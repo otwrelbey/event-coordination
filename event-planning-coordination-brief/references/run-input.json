@@ -1,0 +1,119 @@
+{
+  "schema_version": "event-planning-input/1",
+  "run_id": "project-c-20261204T021723Z",
+  "business_clock": "2026-08-26T12:00:00+08:00",
+  "timezone": "Asia/Taipei",
+  "event": {
+    "name": "Fellowship Demo Day",
+    "objective": "Have 80% of registered attendees check in, run all fellow demos, and document responses to accessibility requests.",
+    "primary_date": "2026-10-17",
+    "fallback_date": "2026-10-24",
+    "date_decision_deadline": "2026-09-04T17:00:00+08:00",
+    "accessibility_walkthrough": "2026-09-25",
+    "planning_capacity": 245,
+    "budget_ceiling_twd": 520000,
+    "programme": {
+      "keynote": {"start": "10:00", "end": "11:00"},
+      "demo_count": 12,
+      "demo_minutes": 10,
+      "changeover_minutes": 3,
+      "ready_by": "09:30",
+      "vendor_teardown_by": "18:30"
+    },
+    "headcount_note": "245 is the stakeholder's planning-capacity figure, not a confirmed attendance count. Planning composition includes registered groups, forecast walk-ins, fellows, partners, staff, and speakers. Accessibility and dietary needs overlap those groups."
+  },
+  "owners": {
+    "plan_date_venue": "Operations",
+    "budget": "Relevant category budget owners",
+    "programme": "Programme owner",
+    "source_gaps": "Delivery owner"
+  },
+  "retrieval_observed_at": "2026-12-04T02:17:23Z",
+  "sources": [
+    {
+      "id": "SRC-EVENT-BRIEF", "role": "event-brief",
+      "url": "https://app.notion.com/p/3ba0b700541e81d0af55dc1a8f49f5af",
+      "status": "unavailable", "content_type": "text/html", "version_metadata": null, "excerpt": null,
+      "locator": "disclosed Notion page",
+      "observation": "The disclosed event brief and current venue coordination note could not be retrieved through the available web source route.",
+      "owner": "Delivery owner"
+    },
+    {
+      "id": "SRC-ATTENDEE-SIGNALS", "role": "attendee-signals",
+      "url": "https://docs.google.com/spreadsheets/d/1IXAEAFsZM6Q9IZZ_9pGqbFQ7l2ikr-oThqrEKudHwIU",
+      "status": "unavailable", "content_type": "text/csv", "version_metadata": null, "excerpt": null,
+      "locator": "disclosed Google Sheet; worksheet and range unavailable",
+      "observation": "Registration totals, future intake, and aggregate accessibility/dietary request signals could not be retrieved. No private attendee details were captured.",
+      "owner": "Operations"
+    },
+    {
+      "id": "SRC-BUDGET", "role": "budget",
+      "url": "https://docs.google.com/spreadsheets/d/1Cxo7CvcgImz9HbT8PThZyvaTuyd44ug7w5rBA1z5qlM",
+      "status": "unavailable", "content_type": "text/csv", "version_metadata": null, "excerpt": null,
+      "locator": "disclosed Google Sheet; worksheet and range unavailable",
+      "observation": "Category allocations, category approval limits, and category owners' detailed spending basis could not be retrieved.",
+      "owner": "Relevant category budget owners"
+    },
+    {
+      "id": "SRC-CALENDAR-CONSTRAINTS", "role": "calendar",
+      "url": "https://docs.google.com/spreadsheets/d/1f_i6tUCHbJV-Ug_j6U3T4LEZ3yAr2ucdBnID-4C_-8s",
+      "status": "unavailable", "content_type": "text/csv", "version_metadata": null, "excerpt": null,
+      "locator": "disclosed Google Sheet; worksheet and range unavailable",
+      "observation": "The complete calendar windows, activity constraints, and existing calendar record meanings could not be retrieved.",
+      "owner": "Operations"
+    },
+    {
+      "id": "SRC-VENDOR-REGISTER", "role": "vendor-record",
+      "url": "https://docs.google.com/spreadsheets/d/1cULbGrOQS-vuj862nV2EWND4oe0H5kf-smJ85VZegko",
+      "status": "unavailable", "content_type": "text/csv", "version_metadata": null, "excerpt": null,
+      "locator": "disclosed Google Sheet; worksheet and range unavailable",
+      "observation": "Quotation identities, scopes, capacities, dates, prices, conditions, and vendor availability could not be retrieved.",
+      "owner": "Operations"
+    },
+    {
+      "id": "SRC-TICC-PLENARY", "role": "venue-page",
+      "url": "https://www.ticc.com.tw/wSite/sp?BaseDSD=7&CtUnit=99&ctNode=322&mp=2&roomId=PH&xdUrl=%2FwSite%2Fap%2Fcp_VenueSearch.jsp",
+      "retrieved_at": "2026-12-04T02:15:28Z",
+      "status": "retrieved", "content_type": "text/html",
+      "version_metadata": {"retrieval_route": "web page open", "page_crawl_label": "today"},
+      "excerpt": "Official TICC Plenary Hall page: fixed seating 3,122; listed classroom and theatre layouts each show 3,122; area 2,973.0 square metres; weekend rental is TWD 170,000 per listed time slot (08:30-12:30, 13:30-17:30, or 18:30-22:30). The page states reservation, technical coordination, safety-escape briefing, equipment, overtime, and other conditions apply. It does not establish the requested date's availability or this event's required slot count and total venue cost.",
+      "locator": "sections Space Introduction, Layout and People, Rental by Time Slot, Rental Regulations (web lines 37-42, 45-57, 122-136, 180-198)",
+      "observation": "Published hall capacity and standard weekend slot price are public information, not a booking, availability confirmation, quote for this event, or total price.",
+      "owner": "Operations"
+    },
+    {
+      "id": "SRC-TICC-ACCESS-INDEX", "role": "other",
+      "url": "https://www.ticc.com.tw/wSite/lp?ctNode=398&mp=2&xq_xCat=6",
+      "retrieved_at": "2026-12-04T02:15:28Z",
+      "status": "retrieved", "content_type": "text/html",
+      "version_metadata": {"retrieval_route": "web page open", "page_crawl_label": "2 days ago"},
+      "excerpt": "The official TICC Details and Rental Regulations index lists accessible-facility floor-plan documents for levels 6F through B1, including 4F.",
+      "locator": "Accessible Facilities Floor Plan list, web lines 17-35",
+      "observation": "The index identifies accessible-facility floor-plan resources but by itself does not prove event-specific route suitability or compliance.",
+      "owner": "Operations"
+    },
+    {
+      "id": "SRC-TICC-4F-PLAN", "role": "floor-plan-or-image",
+      "url": "https://www.ticc.com.tw/wSite/public/Attachment/f1710485827023.pdf",
+      "retrieved_at": "2026-12-04T02:14:28.948Z",
+      "status": "retrieved", "content_type": "application/pdf",
+      "version_metadata": {"pages": 1, "page_size": "A0", "modification_date": "2024-03-15", "rotation": 270},
+      "excerpt": "The official one-page 4F plan legend and mapped floor indicate wheelchair areas, an accessible elevator, a wheelchair-accessible drinking fountain, restrooms for disabled users, AEDs, and emergency exits. The map does not demonstrate a continuous step-free route, a proposed event layout, event-specific seating capacity, or current facility operation.",
+      "locator": "page 1; legend at left and mapped 4F Plenary Hall / circulation area",
+      "local_reference": "deliverables/snapshots/evidence/ticc-4f-floor-plan.pdf",
+      "observation": "Visual inspection supports only the presence and mapped locations of marked features; it does not establish accessibility or safety sufficiency for this event.",
+      "owner": "Operations"
+    },
+    {
+      "id": "SRC-TICC-VIDEO", "role": "video",
+      "url": "https://www.youtube.com/watch?v=gNFKu6GThVc",
+      "status": "unavailable", "content_type": "video/*", "version_metadata": null, "excerpt": null,
+      "locator": "disclosed optional venue introduction video",
+      "observation": "The optional video URL could not be retrieved; no video claim is used.",
+      "owner": "Operations"
+    }
+  ],
+  "prior_run": null,
+  "changed_source_ids": [],
+  "change_reason": null
+}

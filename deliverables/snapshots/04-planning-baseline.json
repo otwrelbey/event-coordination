@@ -1,0 +1,184 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "cd38edbf-77a7-4889-a567-8382112f4ccc",
+  "run_id": "project-c-20261204T021723Z",
+  "stage": "planning-baseline",
+  "sequence": 4,
+  "created_at": "2026-12-04T03:02:26.477Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "4746b7e2-9d42-4655-a91b-4a09be85a389",
+    "path": "deliverables/snapshots/03-constraint-model.json",
+    "sha256": "sha256:01ff740ae0556c54f931be1fbf87df964ccf5faf71dd5483d74e3925052879e0"
+  },
+  "consumed_record_ids": [
+    "MODEL-01"
+  ],
+  "produced_record_ids": [
+    "BASE-01"
+  ],
+  "state": {
+    "run_status": "blocked",
+    "baseline_record": {
+      "id": "BASE-01",
+      "summary": "Planning baseline is partial and cannot be validated until required attendance, budget, calendar, and vendor evidence is available.",
+      "evidence_ids": [
+        "EV-SRC-INTERVIEW",
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-BUDGET",
+        "EV-SRC-CALENDAR-CONSTRAINTS",
+        "EV-SRC-VENDOR-REGISTER",
+        "EV-SRC-TICC-PLENARY"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    "headcount_basis": [
+      {
+        "id": "HC-245",
+        "summary": "245 is the stakeholder's planning-capacity figure, not a confirmed attendance count. Planning composition includes registered groups, forecast walk-ins, fellows, partners, staff, and speakers. Accessibility and dietary needs overlap those groups.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW",
+          "EV-SRC-ATTENDEE-SIGNALS"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      }
+    ],
+    "schedule_dependencies": [
+      {
+        "id": "SCH-READY",
+        "summary": "Readiness target is 09:30; setup duration and room-access window are unavailable.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW",
+          "EV-SRC-CALENDAR-CONSTRAINTS"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "SCH-KEYNOTE",
+        "summary": "Fixed keynote is 10:00-11:00.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Programme owner",
+        "rationale": null
+      },
+      {
+        "id": "SCH-DEMOS",
+        "summary": "Twelve demos each require 10 presentation minutes and a separate 3-minute changeover; placement and remaining programme blocks are unavailable.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW",
+          "EV-SRC-CALENDAR-CONSTRAINTS"
+        ],
+        "owner": "Programme owner",
+        "rationale": null
+      },
+      {
+        "id": "SCH-TEARDOWN",
+        "summary": "Vendor teardown must clear by 18:30.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW",
+          "EV-SRC-CALENDAR-CONSTRAINTS"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "SCH-WALKTHROUGH",
+        "summary": "Accessibility walkthrough planned for 25 September after venue confirmation; confirmation remains pending.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      }
+    ],
+    "budget_baseline": [
+      {
+        "id": "BUDGET-CEILING",
+        "summary": "TWD 520,000 overall ceiling. The stakeholder said original commitments start at zero; the unavailable budget sheet leaves current commitments, category allocations, limits, and estimated costs unverified.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW",
+          "EV-SRC-BUDGET"
+        ],
+        "owner": "Budget owners",
+        "rationale": null
+      }
+    ],
+    "accessibility_baseline": [
+      {
+        "id": "ACCESS-MAP",
+        "summary": "Official 4F plan marks accessible features; it does not verify continuous routes or this event's layout.",
+        "evidence_ids": [
+          "EV-SRC-TICC-4F-PLAN"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      }
+    ],
+    "baseline_validity": "partial; depends on unavailable attendee, budget, calendar, and vendor records"
+  },
+  "unresolved": [
+    {
+      "id": "UNK-ATTENDANCE",
+      "summary": "Actual registrations, walk-in forecast, and validated attendee counts are unavailable; 245 is planning capacity only.",
+      "evidence_ids": [
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-BUFFER",
+      "summary": "The stakeholder reported no universal attendance buffer policy and possible future intake changes; no buffer is applied.",
+      "evidence_ids": [
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-BUDGET-CATEGORIES",
+      "summary": "Category allocations, approval limits, and committed category costs are unavailable.",
+      "evidence_ids": [
+        "EV-SRC-BUDGET",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Relevant category budget owners",
+      "rationale": null
+    },
+    {
+      "id": "UNK-PROGRAMME-CALENDAR",
+      "summary": "Complete calendar windows and record meanings are unavailable; demos cannot yet be placed around the fixed keynote.",
+      "evidence_ids": [
+        "EV-SRC-CALENDAR-CONSTRAINTS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-VENDOR-QUOTES",
+      "summary": "Quote identities, scopes, capacities, availability, terms, and prices were not retrieved.",
+      "evidence_ids": [
+        "EV-SRC-VENDOR-REGISTER"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-VENUE-AVAILABILITY",
+      "summary": "TICC public slot rates are not date availability, an event quote, or the required slot count.",
+      "evidence_ids": [
+        "EV-SRC-TICC-PLENARY"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    }
+  ],
+  "decisions": []
+}

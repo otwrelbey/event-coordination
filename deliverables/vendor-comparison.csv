@@ -1,0 +1,2 @@
+option_id,quote_ids,planning_people,cost_twd,currency,feasibility,availability_status,evidence_ids,tradeoffs,unresolved,approval_status
+VENUE-TICC-PLENARY,[],245,,TWD,unverified,unknown,"[""EV-SRC-TICC-PLENARY"",""EV-SRC-TICC-4F-PLAN""]","Official capacity and slot rate are available; event-specific venue scope, total price, and availability are not.",No quote ID or confirmed total cost; standard slot rate does not establish event cost.,pending

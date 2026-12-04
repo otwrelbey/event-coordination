@@ -1,0 +1,178 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "ace59d3f-e719-4592-b7c8-cc260c6a4ece",
+  "run_id": "project-c-20261204T021723Z",
+  "stage": "feasibility-testing",
+  "sequence": 6,
+  "created_at": "2026-12-04T03:02:26.477Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "a030fc0a-09cc-4b74-bef0-dabf19fbb2aa",
+    "path": "deliverables/snapshots/05-option-generation.json",
+    "sha256": "sha256:e81e2a1d58291fe94551c197fd175b72aac2e1d23366de78554bc89fbee4fb46"
+  },
+  "consumed_record_ids": [
+    "VENUE-TICC-PLENARY",
+    "BASE-01"
+  ],
+  "produced_record_ids": [
+    "FEAS-TICC-01"
+  ],
+  "state": {
+    "run_status": "blocked",
+    "option_results": [
+      {
+        "id": "FEAS-TICC-01",
+        "summary": "TICC Plenary Hall candidate",
+        "evidence_ids": [
+          "EV-SRC-TICC-PLENARY",
+          "EV-SRC-TICC-4F-PLAN"
+        ],
+        "feasibility": "unverified",
+        "checks": [
+          {
+            "id": "capacity",
+            "result": "public capacity exceeds the 245 planning-capacity figure, but room layout and validated attendance basis remain unresolved"
+          },
+          {
+            "id": "date_availability",
+            "result": "unverified; no availability confirmation"
+          },
+          {
+            "id": "budget",
+            "result": "unverified; standard weekend slot price is not a total for unknown event duration and scope"
+          },
+          {
+            "id": "accessibility_safety",
+            "result": "unverified for this event; map marks features but layout, continuous route, operations, and services are not established"
+          },
+          {
+            "id": "programme",
+            "result": "unverified; full calendar constraints unavailable"
+          }
+        ]
+      }
+    ],
+    "unresolved_conditions": [
+      {
+        "id": "UNK-ATTENDANCE",
+        "summary": "Actual registrations, walk-in forecast, and validated attendee counts are unavailable; 245 is planning capacity only.",
+        "evidence_ids": [
+          "EV-SRC-ATTENDEE-SIGNALS",
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "UNK-BUFFER",
+        "summary": "The stakeholder reported no universal attendance buffer policy and possible future intake changes; no buffer is applied.",
+        "evidence_ids": [
+          "EV-SRC-ATTENDEE-SIGNALS",
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "UNK-BUDGET-CATEGORIES",
+        "summary": "Category allocations, approval limits, and committed category costs are unavailable.",
+        "evidence_ids": [
+          "EV-SRC-BUDGET",
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Relevant category budget owners",
+        "rationale": null
+      },
+      {
+        "id": "UNK-PROGRAMME-CALENDAR",
+        "summary": "Complete calendar windows and record meanings are unavailable; demos cannot yet be placed around the fixed keynote.",
+        "evidence_ids": [
+          "EV-SRC-CALENDAR-CONSTRAINTS",
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "UNK-VENDOR-QUOTES",
+        "summary": "Quote identities, scopes, capacities, availability, terms, and prices were not retrieved.",
+        "evidence_ids": [
+          "EV-SRC-VENDOR-REGISTER"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "UNK-VENUE-AVAILABILITY",
+        "summary": "TICC public slot rates are not date availability, an event quote, or the required slot count.",
+        "evidence_ids": [
+          "EV-SRC-TICC-PLENARY"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "UNK-ATTENDANCE",
+      "summary": "Actual registrations, walk-in forecast, and validated attendee counts are unavailable; 245 is planning capacity only.",
+      "evidence_ids": [
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-BUFFER",
+      "summary": "The stakeholder reported no universal attendance buffer policy and possible future intake changes; no buffer is applied.",
+      "evidence_ids": [
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-BUDGET-CATEGORIES",
+      "summary": "Category allocations, approval limits, and committed category costs are unavailable.",
+      "evidence_ids": [
+        "EV-SRC-BUDGET",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Relevant category budget owners",
+      "rationale": null
+    },
+    {
+      "id": "UNK-PROGRAMME-CALENDAR",
+      "summary": "Complete calendar windows and record meanings are unavailable; demos cannot yet be placed around the fixed keynote.",
+      "evidence_ids": [
+        "EV-SRC-CALENDAR-CONSTRAINTS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-VENDOR-QUOTES",
+      "summary": "Quote identities, scopes, capacities, availability, terms, and prices were not retrieved.",
+      "evidence_ids": [
+        "EV-SRC-VENDOR-REGISTER"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-VENUE-AVAILABILITY",
+      "summary": "TICC public slot rates are not date availability, an event quote, or the required slot count.",
+      "evidence_ids": [
+        "EV-SRC-TICC-PLENARY"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    }
+  ],
+  "decisions": []
+}

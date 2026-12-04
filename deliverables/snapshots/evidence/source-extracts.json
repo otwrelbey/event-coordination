@@ -1,0 +1,35 @@
+{
+  "note": "Permitted extracts used by this run. Excerpt hashes cover excerpt bytes; the floor-plan content hash covers captured PDF bytes. No private attendee contact or medical details are retained.",
+  "sources": [
+    {
+      "source_id": "SRC-TICC-PLENARY",
+      "evidence_id": "EV-SRC-TICC-PLENARY",
+      "url": "https://www.ticc.com.tw/wSite/sp?BaseDSD=7&CtUnit=99&ctNode=322&mp=2&roomId=PH&xdUrl=%2FwSite%2Fap%2Fcp_VenueSearch.jsp",
+      "retrieved_at": "2026-12-04T02:15:28Z",
+      "locator": "sections Space Introduction, Layout and People, Rental by Time Slot, Rental Regulations (web lines 37-42, 45-57, 122-136, 180-198)",
+      "excerpt": "Official TICC Plenary Hall page: fixed seating 3,122; listed classroom and theatre layouts each show 3,122; area 2,973.0 square metres; weekend rental is TWD 170,000 per listed time slot (08:30-12:30, 13:30-17:30, or 18:30-22:30). The page states reservation, technical coordination, safety-escape briefing, equipment, overtime, and other conditions apply. It does not establish the requested date's availability or this event's required slot count and total venue cost.",
+      "hash_scope": "preserved excerpt UTF-8 bytes",
+      "excerpt_sha256": "sha256:de8cd6f10a9e5124828d0332df16aabaad9162ff2e2e5765f18f98ae163b19f8"
+    },
+    {
+      "source_id": "SRC-TICC-ACCESS-INDEX",
+      "evidence_id": "EV-SRC-TICC-ACCESS-INDEX",
+      "url": "https://www.ticc.com.tw/wSite/lp?ctNode=398&mp=2&xq_xCat=6",
+      "retrieved_at": "2026-12-04T02:15:28Z",
+      "locator": "Accessible Facilities Floor Plan list, web lines 17-35",
+      "excerpt": "The official TICC Details and Rental Regulations index lists accessible-facility floor-plan documents for levels 6F through B1, including 4F.",
+      "hash_scope": "preserved excerpt UTF-8 bytes",
+      "excerpt_sha256": "sha256:edaf4af5a8f59b12d4adfad4a9f5f7da001cfe04de50104f2e176289cd38f66d"
+    },
+    {
+      "source_id": "SRC-TICC-4F-PLAN",
+      "evidence_id": "EV-SRC-TICC-4F-PLAN",
+      "url": "https://www.ticc.com.tw/wSite/public/Attachment/f1710485827023.pdf",
+      "retrieved_at": "2026-12-04T02:14:28.948Z",
+      "locator": "page 1; legend at left and mapped 4F Plenary Hall / circulation area",
+      "excerpt": "The official one-page 4F plan legend and mapped floor indicate wheelchair areas, an accessible elevator, a wheelchair-accessible drinking fountain, restrooms for disabled users, AEDs, and emergency exits. The map does not demonstrate a continuous step-free route, a proposed event layout, event-specific seating capacity, or current facility operation.",
+      "hash_scope": "separately preserved excerpt UTF-8 bytes; source content hash covers captured media bytes",
+      "excerpt_sha256": "sha256:7392798a31a9db9139f9719078378485836f579ca151e4e26b0e4db849080def"
+    }
+  ]
+}

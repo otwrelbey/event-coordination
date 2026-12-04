@@ -1,0 +1,50 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "a030fc0a-09cc-4b74-bef0-dabf19fbb2aa",
+  "run_id": "project-c-20261204T021723Z",
+  "stage": "option-generation",
+  "sequence": 5,
+  "created_at": "2026-12-04T03:02:26.477Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "cd38edbf-77a7-4889-a567-8382112f4ccc",
+    "path": "deliverables/snapshots/04-planning-baseline.json",
+    "sha256": "sha256:006d28ae1b48c681118f376828b52908896408388946676444d42ea68f1e740d"
+  },
+  "consumed_record_ids": [
+    "BASE-01"
+  ],
+  "produced_record_ids": [
+    "VENUE-TICC-PLENARY"
+  ],
+  "state": {
+    "run_status": "blocked",
+    "options": [
+      {
+        "id": "VENUE-TICC-PLENARY",
+        "summary": "TICC Plenary Hall is a disclosed venue candidate. Its official page lists 3,122 fixed seats and TWD 170,000 per weekend slot; availability, total slots, event quote, and operating conditions remain unresolved.",
+        "evidence_ids": [
+          "EV-SRC-TICC-PLENARY",
+          "EV-SRC-TICC-4F-PLAN"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      }
+    ],
+    "rejected_early": [],
+    "generation_limit": "No materially different vendor package or alternate venue can be grounded without the event brief, attendee, budget, calendar, and vendor records."
+  },
+  "unresolved": [
+    {
+      "id": "GAP-OPTIONS",
+      "summary": "Source-backed alternatives are unavailable; do not invent competing venues or quotations.",
+      "evidence_ids": [
+        "EV-SRC-EVENT-BRIEF",
+        "EV-SRC-VENDOR-REGISTER"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    }
+  ],
+  "decisions": []
+}

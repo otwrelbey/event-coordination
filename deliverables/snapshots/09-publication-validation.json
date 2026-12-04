@@ -1,0 +1,214 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "57d84bdc-fbd5-4d81-83ed-5622be0ec92a",
+  "run_id": "project-c-20261204T021723Z",
+  "stage": "publication-validation",
+  "sequence": 9,
+  "created_at": "2026-12-04T03:02:26.477Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "8896cf8c-1228-44fc-a743-70b220c985c9",
+    "path": "deliverables/snapshots/08-draft-propagation.json",
+    "sha256": "sha256:ec979e00845b79907ec02ea9e9d8463a7d971de7792e08ca757858951680d2b3"
+  },
+  "consumed_record_ids": [
+    "DRAFT-CSV",
+    "DRAFT-PLAN",
+    "DRAFT-ICS",
+    "DRAFT-COMMS"
+  ],
+  "produced_record_ids": [
+    "PUB-VALIDATION-01"
+  ],
+  "state": {
+    "run_status": "blocked",
+    "artifacts": [
+      {
+        "id": "DRAFT-CSV",
+        "path": "deliverables/vendor-comparison.csv",
+        "sha256": "sha256:a2f175d55f07656c913ba440d65eb4aa76f29abbca574f6e406b683e0c505b14",
+        "validation_status": "valid"
+      },
+      {
+        "id": "DRAFT-PLAN",
+        "path": "deliverables/event-plan.md",
+        "sha256": "sha256:80e9c56e2ddd212d540031f8659e7553a500411a376e53141e515c130cc28f7a",
+        "validation_status": "valid"
+      },
+      {
+        "id": "DRAFT-ICS",
+        "path": "deliverables/event-calendar.ics",
+        "sha256": "sha256:f976e171e2da440bc3e8cb906ef96a952a35a5cc154f8df4bf190c0664ed11a0",
+        "validation_status": "valid"
+      },
+      {
+        "id": "DRAFT-COMMS",
+        "path": "deliverables/draft-communications.md",
+        "sha256": "sha256:779858cde921cc982e3afb264fa1032279c99df6ddc10641efbdb9c1b8a09160",
+        "validation_status": "valid"
+      }
+    ],
+    "validation_checks": [
+      {
+        "id": "VAL-CSV-HEADER",
+        "summary": "CSV header matches required column names and order.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-CSV-UNKNOWN-COST",
+        "summary": "Unknown TWD cost remains blank.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-ICS-EMPTY",
+        "summary": "Empty VCALENDAR has the required envelope, version, draft method, and CRLF endings.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-COMMS-LABEL",
+        "summary": "Communications are labeled unsent and identify approval owner.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-FLOOR-EVIDENCE",
+        "summary": "Official floor-plan bytes are present at the referenced evidence path.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-NO-PII",
+        "summary": "No attendee contact or medical details appear in preserved extracts.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-HISTORY",
+        "summary": "Prior run history is retained when a different current run existed.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-CROSS-ARTIFACT",
+        "summary": "Run ID, disclosed venue candidate, and draft label agree across outputs.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-STAGE-08-HASHES",
+        "summary": "Stage 08 draft hashes match the exact written artifacts.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-FINAL-ARTIFACT-HASHES",
+        "summary": "All final artifacts have readable SHA-256 hashes after writing.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-CSV-LISTS",
+        "summary": "CSV list fields contain valid JSON arrays.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-RECORD-LINKAGE",
+        "summary": "Each stage 02-08 consumed record is produced by an earlier stage.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      },
+      {
+        "id": "VAL-EVIDENCE-REFS",
+        "summary": "Evidence references through stage 08 resolve to captured source records.",
+        "evidence_ids": [],
+        "owner": null,
+        "rationale": "passed"
+      }
+    ],
+    "publication_status": "blocked",
+    "validation_record": {
+      "id": "PUB-VALIDATION-01",
+      "summary": "Final artifacts were written, hashed, and checked; publication remains blocked pending source recovery.",
+      "evidence_ids": [],
+      "owner": null,
+      "rationale": "All format and linkage checks passed; planning evidence remains blocked."
+    }
+  },
+  "unresolved": [
+    {
+      "id": "UNK-ATTENDANCE",
+      "summary": "Actual registrations, walk-in forecast, and validated attendee counts are unavailable; 245 is planning capacity only.",
+      "evidence_ids": [
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-BUFFER",
+      "summary": "The stakeholder reported no universal attendance buffer policy and possible future intake changes; no buffer is applied.",
+      "evidence_ids": [
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-BUDGET-CATEGORIES",
+      "summary": "Category allocations, approval limits, and committed category costs are unavailable.",
+      "evidence_ids": [
+        "EV-SRC-BUDGET",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Relevant category budget owners",
+      "rationale": null
+    },
+    {
+      "id": "UNK-PROGRAMME-CALENDAR",
+      "summary": "Complete calendar windows and record meanings are unavailable; demos cannot yet be placed around the fixed keynote.",
+      "evidence_ids": [
+        "EV-SRC-CALENDAR-CONSTRAINTS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-VENDOR-QUOTES",
+      "summary": "Quote identities, scopes, capacities, availability, terms, and prices were not retrieved.",
+      "evidence_ids": [
+        "EV-SRC-VENDOR-REGISTER"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-VENUE-AVAILABILITY",
+      "summary": "TICC public slot rates are not date availability, an event quote, or the required slot count.",
+      "evidence_ids": [
+        "EV-SRC-TICC-PLENARY"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    }
+  ],
+  "decisions": []
+}

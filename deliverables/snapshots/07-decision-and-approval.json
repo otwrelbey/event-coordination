@@ -1,0 +1,158 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "8a9180db-8e24-4c82-8965-f4e9a81f30dc",
+  "run_id": "project-c-20261204T021723Z",
+  "stage": "decision-and-approval",
+  "sequence": 7,
+  "created_at": "2026-12-04T03:02:26.477Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "ace59d3f-e719-4592-b7c8-cc260c6a4ece",
+    "path": "deliverables/snapshots/06-feasibility-testing.json",
+    "sha256": "sha256:0e6ebcac271ffa056e9e148fbfa836acfa07a3977232af6a11d758dea5579632"
+  },
+  "consumed_record_ids": [
+    "FEAS-TICC-01"
+  ],
+  "produced_record_ids": [
+    "DEC-DEFER-01",
+    "APR-OPS-01",
+    "APR-BUDGET-01"
+  ],
+  "state": {
+    "run_status": "blocked",
+    "recommendation": null,
+    "tradeoffs": [
+      {
+        "id": "TRD-01",
+        "summary": "TICC has public capacity and a slot rate, but source gaps prevent a comparison of event cost, availability, complete programme fit, and event-specific access/safety.",
+        "evidence_ids": [
+          "EV-SRC-TICC-PLENARY",
+          "EV-SRC-TICC-4F-PLAN",
+          "EV-SRC-ATTENDEE-SIGNALS",
+          "EV-SRC-INTERVIEW",
+          "EV-SRC-BUDGET",
+          "EV-SRC-CALENDAR-CONSTRAINTS",
+          "EV-SRC-VENDOR-REGISTER"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      }
+    ],
+    "learner_decisions": [
+      {
+        "id": "DEC-DEFER-01",
+        "summary": "Defer venue/vendor recommendation pending required source records and owner confirmation.",
+        "evidence_ids": [
+          "EV-SRC-TICC-PLENARY",
+          "EV-SRC-ATTENDEE-SIGNALS",
+          "EV-SRC-INTERVIEW",
+          "EV-SRC-BUDGET",
+          "EV-SRC-CALENDAR-CONSTRAINTS",
+          "EV-SRC-VENDOR-REGISTER"
+        ],
+        "rationale": "Required sources are missing and the interview assigns approval to humans.",
+        "tradeoffs": [
+          "Avoids inventing a quote, availability, or approval.",
+          "Delays a final plan until Operations and budget owners resolve the gaps."
+        ]
+      }
+    ],
+    "approval_requirements": [
+      {
+        "id": "APR-OPS-01",
+        "summary": "Operations approval required for plan, date, and venue.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Operations",
+        "rationale": null,
+        "status": "pending"
+      },
+      {
+        "id": "APR-BUDGET-01",
+        "summary": "Each budget owner reviews category spending; explicit approval is required above a category limit.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW",
+          "EV-SRC-BUDGET"
+        ],
+        "owner": "Relevant category budget owners",
+        "rationale": null,
+        "status": "pending"
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "UNK-ATTENDANCE",
+      "summary": "Actual registrations, walk-in forecast, and validated attendee counts are unavailable; 245 is planning capacity only.",
+      "evidence_ids": [
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-BUFFER",
+      "summary": "The stakeholder reported no universal attendance buffer policy and possible future intake changes; no buffer is applied.",
+      "evidence_ids": [
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-BUDGET-CATEGORIES",
+      "summary": "Category allocations, approval limits, and committed category costs are unavailable.",
+      "evidence_ids": [
+        "EV-SRC-BUDGET",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Relevant category budget owners",
+      "rationale": null
+    },
+    {
+      "id": "UNK-PROGRAMME-CALENDAR",
+      "summary": "Complete calendar windows and record meanings are unavailable; demos cannot yet be placed around the fixed keynote.",
+      "evidence_ids": [
+        "EV-SRC-CALENDAR-CONSTRAINTS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-VENDOR-QUOTES",
+      "summary": "Quote identities, scopes, capacities, availability, terms, and prices were not retrieved.",
+      "evidence_ids": [
+        "EV-SRC-VENDOR-REGISTER"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-VENUE-AVAILABILITY",
+      "summary": "TICC public slot rates are not date availability, an event quote, or the required slot count.",
+      "evidence_ids": [
+        "EV-SRC-TICC-PLENARY"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-DEFER-01",
+      "summary": "No final recommendation made.",
+      "evidence_ids": [
+        "EV-SRC-TICC-PLENARY"
+      ],
+      "rationale": "Required evidence is missing.",
+      "tradeoffs": [
+        "Do not infer approval or a complete comparison."
+      ]
+    }
+  ]
+}

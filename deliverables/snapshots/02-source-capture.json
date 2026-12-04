@@ -1,0 +1,438 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "c9f2d3c2-4cdf-49b3-aacf-be456e5334ec",
+  "run_id": "project-c-20261204T021723Z",
+  "stage": "source-capture",
+  "sequence": 2,
+  "created_at": "2026-12-04T03:02:26.477Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "47fe128c-d336-48d2-8e85-a6ba396e4d78",
+    "path": "deliverables/snapshots/01-scope-and-approval-gates.json",
+    "sha256": "sha256:53263ffdefaec4ff132d212d0c6066effec513db5a28973c9f230cbecb963286"
+  },
+  "consumed_record_ids": [
+    "SCOPE-01"
+  ],
+  "produced_record_ids": [
+    "SRC-EVENT-BRIEF",
+    "SRC-ATTENDEE-SIGNALS",
+    "SRC-BUDGET",
+    "SRC-CALENDAR-CONSTRAINTS",
+    "SRC-VENDOR-REGISTER",
+    "SRC-TICC-PLENARY",
+    "SRC-TICC-ACCESS-INDEX",
+    "SRC-TICC-4F-PLAN",
+    "SRC-TICC-VIDEO",
+    "SRC-INTERVIEW-01-C"
+  ],
+  "state": {
+    "run_status": "blocked",
+    "sources": [
+      {
+        "id": "SRC-EVENT-BRIEF",
+        "summary": "The disclosed event brief and current venue coordination note could not be retrieved through the available web source route.",
+        "evidence_ids": [
+          "EV-SRC-EVENT-BRIEF"
+        ],
+        "owner": "Delivery owner",
+        "source_role": "event-brief",
+        "url": "https://app.notion.com/p/3ba0b700541e81d0af55dc1a8f49f5af",
+        "locator": "disclosed Notion page",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/html",
+        "version_metadata": null,
+        "content_hash": null,
+        "hash_scope": null,
+        "local_reference": null,
+        "observations": [
+          {
+            "id": "OBS-SRC-EVENT-BRIEF",
+            "summary": "The disclosed event brief and current venue coordination note could not be retrieved through the available web source route.",
+            "locator": {
+              "kind": "other",
+              "value": "disclosed Notion page"
+            }
+          }
+        ]
+      },
+      {
+        "id": "SRC-ATTENDEE-SIGNALS",
+        "summary": "Registration totals, future intake, and aggregate accessibility/dietary request signals could not be retrieved. No private attendee details were captured.",
+        "evidence_ids": [
+          "EV-SRC-ATTENDEE-SIGNALS"
+        ],
+        "owner": "Operations",
+        "source_role": "attendee-signals",
+        "url": "https://docs.google.com/spreadsheets/d/1IXAEAFsZM6Q9IZZ_9pGqbFQ7l2ikr-oThqrEKudHwIU",
+        "locator": "disclosed Google Sheet; worksheet and range unavailable",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/csv",
+        "version_metadata": null,
+        "content_hash": null,
+        "hash_scope": null,
+        "local_reference": null,
+        "observations": [
+          {
+            "id": "OBS-SRC-ATTENDEE-SIGNALS",
+            "summary": "Registration totals, future intake, and aggregate accessibility/dietary request signals could not be retrieved. No private attendee details were captured.",
+            "locator": {
+              "kind": "other",
+              "value": "disclosed Google Sheet; worksheet and range unavailable"
+            }
+          }
+        ]
+      },
+      {
+        "id": "SRC-BUDGET",
+        "summary": "Category allocations, category approval limits, and category owners' detailed spending basis could not be retrieved.",
+        "evidence_ids": [
+          "EV-SRC-BUDGET"
+        ],
+        "owner": "Relevant category budget owners",
+        "source_role": "budget",
+        "url": "https://docs.google.com/spreadsheets/d/1Cxo7CvcgImz9HbT8PThZyvaTuyd44ug7w5rBA1z5qlM",
+        "locator": "disclosed Google Sheet; worksheet and range unavailable",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/csv",
+        "version_metadata": null,
+        "content_hash": null,
+        "hash_scope": null,
+        "local_reference": null,
+        "observations": [
+          {
+            "id": "OBS-SRC-BUDGET",
+            "summary": "Category allocations, category approval limits, and category owners' detailed spending basis could not be retrieved.",
+            "locator": {
+              "kind": "other",
+              "value": "disclosed Google Sheet; worksheet and range unavailable"
+            }
+          }
+        ]
+      },
+      {
+        "id": "SRC-CALENDAR-CONSTRAINTS",
+        "summary": "The complete calendar windows, activity constraints, and existing calendar record meanings could not be retrieved.",
+        "evidence_ids": [
+          "EV-SRC-CALENDAR-CONSTRAINTS"
+        ],
+        "owner": "Operations",
+        "source_role": "calendar",
+        "url": "https://docs.google.com/spreadsheets/d/1f_i6tUCHbJV-Ug_j6U3T4LEZ3yAr2ucdBnID-4C_-8s",
+        "locator": "disclosed Google Sheet; worksheet and range unavailable",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/csv",
+        "version_metadata": null,
+        "content_hash": null,
+        "hash_scope": null,
+        "local_reference": null,
+        "observations": [
+          {
+            "id": "OBS-SRC-CALENDAR-CONSTRAINTS",
+            "summary": "The complete calendar windows, activity constraints, and existing calendar record meanings could not be retrieved.",
+            "locator": {
+              "kind": "other",
+              "value": "disclosed Google Sheet; worksheet and range unavailable"
+            }
+          }
+        ]
+      },
+      {
+        "id": "SRC-VENDOR-REGISTER",
+        "summary": "Quotation identities, scopes, capacities, dates, prices, conditions, and vendor availability could not be retrieved.",
+        "evidence_ids": [
+          "EV-SRC-VENDOR-REGISTER"
+        ],
+        "owner": "Operations",
+        "source_role": "vendor-record",
+        "url": "https://docs.google.com/spreadsheets/d/1cULbGrOQS-vuj862nV2EWND4oe0H5kf-smJ85VZegko",
+        "locator": "disclosed Google Sheet; worksheet and range unavailable",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/csv",
+        "version_metadata": null,
+        "content_hash": null,
+        "hash_scope": null,
+        "local_reference": null,
+        "observations": [
+          {
+            "id": "OBS-SRC-VENDOR-REGISTER",
+            "summary": "Quotation identities, scopes, capacities, dates, prices, conditions, and vendor availability could not be retrieved.",
+            "locator": {
+              "kind": "other",
+              "value": "disclosed Google Sheet; worksheet and range unavailable"
+            }
+          }
+        ]
+      },
+      {
+        "id": "SRC-TICC-PLENARY",
+        "summary": "Published hall capacity and standard weekend slot price are public information, not a booking, availability confirmation, quote for this event, or total price.",
+        "evidence_ids": [
+          "EV-SRC-TICC-PLENARY"
+        ],
+        "owner": "Operations",
+        "source_role": "venue-page",
+        "url": "https://www.ticc.com.tw/wSite/sp?BaseDSD=7&CtUnit=99&ctNode=322&mp=2&roomId=PH&xdUrl=%2FwSite%2Fap%2Fcp_VenueSearch.jsp",
+        "locator": "sections Space Introduction, Layout and People, Rental by Time Slot, Rental Regulations (web lines 37-42, 45-57, 122-136, 180-198)",
+        "retrieved_at": "2026-12-04T02:15:28Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "retrieval_route": "web page open",
+          "page_crawl_label": "today"
+        },
+        "content_hash": "sha256:de8cd6f10a9e5124828d0332df16aabaad9162ff2e2e5765f18f98ae163b19f8",
+        "hash_scope": "preserved excerpt UTF-8 bytes",
+        "local_reference": "deliverables/snapshots/evidence/source-extracts.json",
+        "observations": [
+          {
+            "id": "OBS-SRC-TICC-PLENARY",
+            "summary": "Published hall capacity and standard weekend slot price are public information, not a booking, availability confirmation, quote for this event, or total price.",
+            "locator": {
+              "kind": "other",
+              "value": "sections Space Introduction, Layout and People, Rental by Time Slot, Rental Regulations (web lines 37-42, 45-57, 122-136, 180-198)"
+            }
+          }
+        ]
+      },
+      {
+        "id": "SRC-TICC-ACCESS-INDEX",
+        "summary": "The index identifies accessible-facility floor-plan resources but by itself does not prove event-specific route suitability or compliance.",
+        "evidence_ids": [
+          "EV-SRC-TICC-ACCESS-INDEX"
+        ],
+        "owner": "Operations",
+        "source_role": "other",
+        "url": "https://www.ticc.com.tw/wSite/lp?ctNode=398&mp=2&xq_xCat=6",
+        "locator": "Accessible Facilities Floor Plan list, web lines 17-35",
+        "retrieved_at": "2026-12-04T02:15:28Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "retrieval_route": "web page open",
+          "page_crawl_label": "2 days ago"
+        },
+        "content_hash": "sha256:edaf4af5a8f59b12d4adfad4a9f5f7da001cfe04de50104f2e176289cd38f66d",
+        "hash_scope": "preserved excerpt UTF-8 bytes",
+        "local_reference": "deliverables/snapshots/evidence/source-extracts.json",
+        "observations": [
+          {
+            "id": "OBS-SRC-TICC-ACCESS-INDEX",
+            "summary": "The index identifies accessible-facility floor-plan resources but by itself does not prove event-specific route suitability or compliance.",
+            "locator": {
+              "kind": "other",
+              "value": "Accessible Facilities Floor Plan list, web lines 17-35"
+            }
+          }
+        ]
+      },
+      {
+        "id": "SRC-TICC-4F-PLAN",
+        "summary": "Visual inspection supports only the presence and mapped locations of marked features; it does not establish accessibility or safety sufficiency for this event.",
+        "evidence_ids": [
+          "EV-SRC-TICC-4F-PLAN"
+        ],
+        "owner": "Operations",
+        "source_role": "floor-plan-or-image",
+        "url": "https://www.ticc.com.tw/wSite/public/Attachment/f1710485827023.pdf",
+        "locator": "page 1; legend at left and mapped 4F Plenary Hall / circulation area",
+        "retrieved_at": "2026-12-04T02:14:28.948Z",
+        "retrieval_status": "retrieved",
+        "content_type": "application/pdf",
+        "version_metadata": {
+          "pages": 1,
+          "page_size": "A0",
+          "modification_date": "2024-03-15",
+          "rotation": 270
+        },
+        "content_hash": "sha256:8805ab527b7bb202a70534120ed4037dbde633301f1935e80bd04f12a7c70367",
+        "hash_scope": "captured source bytes",
+        "local_reference": "deliverables/snapshots/evidence/ticc-4f-floor-plan.pdf",
+        "observations": [
+          {
+            "id": "OBS-SRC-TICC-4F-PLAN",
+            "summary": "Visual inspection supports only the presence and mapped locations of marked features; it does not establish accessibility or safety sufficiency for this event.",
+            "locator": {
+              "kind": "other",
+              "value": "page 1; legend at left and mapped 4F Plenary Hall / circulation area"
+            }
+          }
+        ]
+      },
+      {
+        "id": "SRC-TICC-VIDEO",
+        "summary": "The optional video URL could not be retrieved; no video claim is used.",
+        "evidence_ids": [
+          "EV-SRC-TICC-VIDEO"
+        ],
+        "owner": "Operations",
+        "source_role": "video",
+        "url": "https://www.youtube.com/watch?v=gNFKu6GThVc",
+        "locator": "disclosed optional venue introduction video",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "content_type": "video/*",
+        "version_metadata": null,
+        "content_hash": null,
+        "hash_scope": null,
+        "local_reference": null,
+        "observations": [
+          {
+            "id": "OBS-SRC-TICC-VIDEO",
+            "summary": "The optional video URL could not be retrieved; no video claim is used.",
+            "locator": {
+              "kind": "other",
+              "value": "disclosed optional venue introduction video"
+            }
+          }
+        ]
+      },
+      {
+        "id": "SRC-INTERVIEW-01-C",
+        "summary": "Original user-confirmed stakeholder interview export; recorded answers are authoritative.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": null,
+        "source_role": "other",
+        "url": "interviews/interview-01-C.md",
+        "locator": "complete original Work Sim Markdown export",
+        "retrieved_at": "2026-12-04T03:02:26.477Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/markdown",
+        "version_metadata": {
+          "local_file": true
+        },
+        "content_hash": "sha256:90eccf32bd42d8d21356f3d6e4640911f8257951574892cb409a9bfabaa8f7be",
+        "local_reference": "interviews/interview-01-C.md",
+        "observations": [
+          {
+            "id": "OBS-INTERVIEW-01-C",
+            "summary": "Stakeholder business definitions and approvals were captured from the complete interview export.",
+            "locator": {
+              "kind": "section",
+              "value": "complete interview export"
+            }
+          }
+        ]
+      }
+    ],
+    "capture_manifest": "event-planning-coordination-brief/references/run-input.json",
+    "source_extracts_path": "deliverables/snapshots/evidence/source-extracts.json",
+    "evidence_paths": [
+      {
+        "evidence_id": "EV-SRC-TICC-4F-PLAN",
+        "path": "deliverables/snapshots/evidence/ticc-4f-floor-plan.pdf",
+        "locator": "page 1; legend at left and mapped 4F Plenary Hall / circulation area",
+        "page": 1,
+        "sha256": "sha256:8805ab527b7bb202a70534120ed4037dbde633301f1935e80bd04f12a7c70367"
+      }
+    ],
+    "failed_attempts": [
+      {
+        "source_id": "SRC-EVENT-BRIEF",
+        "url": "https://app.notion.com/p/3ba0b700541e81d0af55dc1a8f49f5af",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "exact_gap": "The disclosed event brief and current venue coordination note could not be retrieved through the available web source route."
+      },
+      {
+        "source_id": "SRC-ATTENDEE-SIGNALS",
+        "url": "https://docs.google.com/spreadsheets/d/1IXAEAFsZM6Q9IZZ_9pGqbFQ7l2ikr-oThqrEKudHwIU",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "exact_gap": "Registration totals, future intake, and aggregate accessibility/dietary request signals could not be retrieved. No private attendee details were captured."
+      },
+      {
+        "source_id": "SRC-BUDGET",
+        "url": "https://docs.google.com/spreadsheets/d/1Cxo7CvcgImz9HbT8PThZyvaTuyd44ug7w5rBA1z5qlM",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "exact_gap": "Category allocations, category approval limits, and category owners' detailed spending basis could not be retrieved."
+      },
+      {
+        "source_id": "SRC-CALENDAR-CONSTRAINTS",
+        "url": "https://docs.google.com/spreadsheets/d/1f_i6tUCHbJV-Ug_j6U3T4LEZ3yAr2ucdBnID-4C_-8s",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "exact_gap": "The complete calendar windows, activity constraints, and existing calendar record meanings could not be retrieved."
+      },
+      {
+        "source_id": "SRC-VENDOR-REGISTER",
+        "url": "https://docs.google.com/spreadsheets/d/1cULbGrOQS-vuj862nV2EWND4oe0H5kf-smJ85VZegko",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "exact_gap": "Quotation identities, scopes, capacities, dates, prices, conditions, and vendor availability could not be retrieved."
+      },
+      {
+        "source_id": "SRC-TICC-VIDEO",
+        "url": "https://www.youtube.com/watch?v=gNFKu6GThVc",
+        "retrieved_at": "2026-12-04T02:17:23Z",
+        "retrieval_status": "unavailable",
+        "exact_gap": "The optional video URL could not be retrieved; no video claim is used."
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "GAP-SRC-EVENT-BRIEF",
+      "summary": "The disclosed event brief and current venue coordination note could not be retrieved through the available web source route.",
+      "evidence_ids": [
+        "EV-SRC-EVENT-BRIEF"
+      ],
+      "owner": "Delivery owner",
+      "rationale": null
+    },
+    {
+      "id": "GAP-SRC-ATTENDEE-SIGNALS",
+      "summary": "Registration totals, future intake, and aggregate accessibility/dietary request signals could not be retrieved. No private attendee details were captured.",
+      "evidence_ids": [
+        "EV-SRC-ATTENDEE-SIGNALS"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "GAP-SRC-BUDGET",
+      "summary": "Category allocations, category approval limits, and category owners' detailed spending basis could not be retrieved.",
+      "evidence_ids": [
+        "EV-SRC-BUDGET"
+      ],
+      "owner": "Relevant category budget owners",
+      "rationale": null
+    },
+    {
+      "id": "GAP-SRC-CALENDAR-CONSTRAINTS",
+      "summary": "The complete calendar windows, activity constraints, and existing calendar record meanings could not be retrieved.",
+      "evidence_ids": [
+        "EV-SRC-CALENDAR-CONSTRAINTS"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "GAP-SRC-VENDOR-REGISTER",
+      "summary": "Quotation identities, scopes, capacities, dates, prices, conditions, and vendor availability could not be retrieved.",
+      "evidence_ids": [
+        "EV-SRC-VENDOR-REGISTER"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "GAP-SRC-TICC-VIDEO",
+      "summary": "The optional video URL could not be retrieved; no video claim is used.",
+      "evidence_ids": [
+        "EV-SRC-TICC-VIDEO"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    }
+  ],
+  "decisions": []
+}

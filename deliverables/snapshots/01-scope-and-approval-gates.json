@@ -1,0 +1,59 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "47fe128c-d336-48d2-8e85-a6ba396e4d78",
+  "run_id": "project-c-20261204T021723Z",
+  "stage": "scope-and-approval-gates",
+  "sequence": 1,
+  "created_at": "2026-12-04T03:02:26.477Z",
+  "status": "complete",
+  "predecessor": null,
+  "consumed_record_ids": [],
+  "produced_record_ids": [
+    "SCOPE-01"
+  ],
+  "state": {
+    "run_status": "blocked",
+    "objective": "Have 80% of registered attendees check in, run all fellow demos, and document responses to accessibility requests.",
+    "decision_deadline": "2026-09-04T17:00:00+08:00",
+    "owners": [
+      "Operations",
+      "Relevant category budget owners",
+      "Programme owner",
+      "Delivery owner"
+    ],
+    "approval_gates": [
+      "Operations approves the plan, date, and venue.",
+      "Each category budget owner approves its category spending.",
+      "Humans alone book vendors, send invitations, and publish calendar events."
+    ],
+    "business_clock": "2026-08-26T12:00:00+08:00",
+    "actual_source_retrieval_times_are_separate": true,
+    "generator_hash": "sha256:7af38c94ea29d341459d29a54e3ef3f26e7f00805c4c9236770d1c3cdd52a881",
+    "privacy_boundary": "No private attendee contact or medical details in general artifacts.",
+    "input_hash": "sha256:66414742ee05868f1cb8af68e55b9fad9d0b84fb2291076feebd3d17aeed0680",
+    "supersedes_run_id": null,
+    "changed_source_ids": [],
+    "change_reason": null,
+    "scope_record": {
+      "id": "SCOPE-01",
+      "summary": "Review-ready Fellowship Demo Day planning package; all external actions remain drafts.",
+      "evidence_ids": [
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    }
+  },
+  "unresolved": [
+    {
+      "id": "GAP-AUTH-01",
+      "summary": "Operations plan/date/venue approval is not granted by the interview; approval remains pending.",
+      "evidence_ids": [
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    }
+  ],
+  "decisions": []
+}

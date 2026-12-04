@@ -1,0 +1,241 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "4746b7e2-9d42-4655-a91b-4a09be85a389",
+  "run_id": "project-c-20261204T021723Z",
+  "stage": "constraint-model",
+  "sequence": 3,
+  "created_at": "2026-12-04T03:02:26.477Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "c9f2d3c2-4cdf-49b3-aacf-be456e5334ec",
+    "path": "deliverables/snapshots/02-source-capture.json",
+    "sha256": "sha256:45383168587a99d87c6bdc59c58f76008bc5cfdcb5a6741529231b9135f6e26b"
+  },
+  "consumed_record_ids": [
+    "SCOPE-01",
+    "SRC-EVENT-BRIEF",
+    "SRC-ATTENDEE-SIGNALS",
+    "SRC-BUDGET",
+    "SRC-CALENDAR-CONSTRAINTS",
+    "SRC-VENDOR-REGISTER",
+    "SRC-TICC-PLENARY",
+    "SRC-TICC-ACCESS-INDEX",
+    "SRC-TICC-4F-PLAN",
+    "SRC-TICC-VIDEO",
+    "SRC-INTERVIEW-01-C"
+  ],
+  "produced_record_ids": [
+    "MODEL-01"
+  ],
+  "state": {
+    "run_status": "blocked",
+    "model_record": {
+      "id": "MODEL-01",
+      "summary": "Constraint model records stakeholder rules, retrieved venue facts, and source gaps.",
+      "evidence_ids": [
+        "EV-SRC-INTERVIEW",
+        "EV-SRC-EVENT-BRIEF",
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-BUDGET",
+        "EV-SRC-CALENDAR-CONSTRAINTS",
+        "EV-SRC-VENDOR-REGISTER",
+        "EV-SRC-TICC-PLENARY",
+        "EV-SRC-TICC-ACCESS-INDEX",
+        "EV-SRC-TICC-4F-PLAN",
+        "EV-SRC-TICC-VIDEO"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    "hard_constraints": [
+      {
+        "id": "HC-BUDGET",
+        "summary": "Overall planning ceiling is TWD 520,000; category limits also apply and require owner approval if exceeded.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW",
+          "EV-SRC-BUDGET"
+        ],
+        "owner": "Budget owners",
+        "rationale": null
+      },
+      {
+        "id": "HC-DATE",
+        "summary": "Primary date 17 October 2026; 24 October is a discussed fallback, not an approved alternative.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "HC-ACCESS",
+        "summary": "Accessibility and safety are hard constraints; feature presence on a plan alone does not establish event-specific sufficiency.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW",
+          "EV-SRC-TICC-4F-PLAN"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "HC-PROGRAMME",
+        "summary": "Keynote 10:00-11:00; 12 demos of 10 minutes each with separate 3-minute changeovers; vendor teardown by 18:30.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Programme owner",
+        "rationale": null
+      }
+    ],
+    "preferences": [
+      {
+        "id": "PREF-OBJECTIVE",
+        "summary": "Objectives and audience precede supplier selection; compare scope, price, capacity, date fit, and hard constraints.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      }
+    ],
+    "assumptions": [
+      {
+        "id": "ASM-CLOCK",
+        "summary": "Use the assignment's frozen business clock 26 August 2026, 12:00 Asia/Taipei; record actual source times separately.",
+        "evidence_ids": [
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": null,
+        "rationale": null
+      }
+    ],
+    "unknowns": [
+      {
+        "id": "UNK-ATTENDANCE",
+        "summary": "Actual registrations, walk-in forecast, and validated attendee counts are unavailable; 245 is planning capacity only.",
+        "evidence_ids": [
+          "EV-SRC-ATTENDEE-SIGNALS",
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "UNK-BUFFER",
+        "summary": "The stakeholder reported no universal attendance buffer policy and possible future intake changes; no buffer is applied.",
+        "evidence_ids": [
+          "EV-SRC-ATTENDEE-SIGNALS",
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "UNK-BUDGET-CATEGORIES",
+        "summary": "Category allocations, approval limits, and committed category costs are unavailable.",
+        "evidence_ids": [
+          "EV-SRC-BUDGET",
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Relevant category budget owners",
+        "rationale": null
+      },
+      {
+        "id": "UNK-PROGRAMME-CALENDAR",
+        "summary": "Complete calendar windows and record meanings are unavailable; demos cannot yet be placed around the fixed keynote.",
+        "evidence_ids": [
+          "EV-SRC-CALENDAR-CONSTRAINTS",
+          "EV-SRC-INTERVIEW"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "UNK-VENDOR-QUOTES",
+        "summary": "Quote identities, scopes, capacities, availability, terms, and prices were not retrieved.",
+        "evidence_ids": [
+          "EV-SRC-VENDOR-REGISTER"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      },
+      {
+        "id": "UNK-VENUE-AVAILABILITY",
+        "summary": "TICC public slot rates are not date availability, an event quote, or the required slot count.",
+        "evidence_ids": [
+          "EV-SRC-TICC-PLENARY"
+        ],
+        "owner": "Operations",
+        "rationale": null
+      }
+    ],
+    "conflicts": [],
+    "interpretation_rules": [
+      "Do not treat planning capacity as confirmed attendance.",
+      "Accessibility and dietary needs overlap headcount groups.",
+      "Quotes are package prices, not per-person rates.",
+      "Missing or conflicting data remains unknown, never zero or approved."
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "UNK-ATTENDANCE",
+      "summary": "Actual registrations, walk-in forecast, and validated attendee counts are unavailable; 245 is planning capacity only.",
+      "evidence_ids": [
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-BUFFER",
+      "summary": "The stakeholder reported no universal attendance buffer policy and possible future intake changes; no buffer is applied.",
+      "evidence_ids": [
+        "EV-SRC-ATTENDEE-SIGNALS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-BUDGET-CATEGORIES",
+      "summary": "Category allocations, approval limits, and committed category costs are unavailable.",
+      "evidence_ids": [
+        "EV-SRC-BUDGET",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Relevant category budget owners",
+      "rationale": null
+    },
+    {
+      "id": "UNK-PROGRAMME-CALENDAR",
+      "summary": "Complete calendar windows and record meanings are unavailable; demos cannot yet be placed around the fixed keynote.",
+      "evidence_ids": [
+        "EV-SRC-CALENDAR-CONSTRAINTS",
+        "EV-SRC-INTERVIEW"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-VENDOR-QUOTES",
+      "summary": "Quote identities, scopes, capacities, availability, terms, and prices were not retrieved.",
+      "evidence_ids": [
+        "EV-SRC-VENDOR-REGISTER"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    },
+    {
+      "id": "UNK-VENUE-AVAILABILITY",
+      "summary": "TICC public slot rates are not date availability, an event quote, or the required slot count.",
+      "evidence_ids": [
+        "EV-SRC-TICC-PLENARY"
+      ],
+      "owner": "Operations",
+      "rationale": null
+    }
+  ],
+  "decisions": []
+}
